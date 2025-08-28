@@ -14,4 +14,4 @@
 ### Description
 Creates a new light at position [x] [y].  Note that this light
 isn't linked to anything, it's just created.  If you want to link,
-use thel link_light function.
+use the link_light function.
