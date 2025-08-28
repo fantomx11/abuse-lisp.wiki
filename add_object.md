@@ -19,4 +19,3 @@ want to add a light, call add_light, not add_object.
 
 ### See also
 * [[add_light]]
-* [[add_object]]
